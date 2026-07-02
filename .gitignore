@@ -21,15 +21,14 @@ venv/
 env/
 ENV/
 
-# ML models & weights
-*.pth
-*.pt
-*.ckpt
-
 # Local runtime data
 history.json
 
-# Images & test data
+# Images & test data (samples/ — исключение, см. ниже)
+test/
+data/
+dataset/
+datasets/
 *.jpg
 *.jpeg
 *.png
@@ -38,10 +37,12 @@ history.json
 *.webp
 *.tiff
 *.tif
-test/
-data/
-dataset/
-datasets/
+!samples/
+!samples/**
+!samples/**/*
+
+# Jupyter (только кеш, ноутбуки в репозитории)
+.ipynb_checkpoints/
 
 # Streamlit
 .streamlit/secrets.toml
